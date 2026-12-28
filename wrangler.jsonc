@@ -2,8 +2,8 @@
 	// The name must match the project name in the Cloudflare dashboard.
 	"name": "target-score-llm",
 	"compatibility_date": "2026-12-01",
-	// The workers.dev address is for looking at the site before targets.wrayx.uk points here. Then set it to false.
-	"workers_dev": true,
+	// Only targets.wrayx.uk is public. The domain is set in the dashboard; without these two lines a deploy turns workers.dev back on.
+	"workers_dev": false,
 	"preview_urls": false,
 	// A static site: no Worker script, only the files that `npm run build` writes to out/.
 	"assets": {
