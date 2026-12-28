@@ -60,6 +60,8 @@
 .model-reply figcaption { color: var(--accent); margin-bottom: 8px; }
 .model-reply figcaption span { color: var(--ink-3); white-space: nowrap; }
 .model-reply blockquote { font-size: 15px; line-height: 1.55; text-wrap: pretty; }
+.prompt-link { color: var(--accent); font-weight: 500; white-space: nowrap; }
+.prompt-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .method-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .calculation { padding-block: var(--section); }
 .plates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }

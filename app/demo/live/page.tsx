@@ -23,7 +23,8 @@ export default function MethodPage() {
         <div className="copy">
           <p className="crumb"><Link href="/">Experiment</Link> / Method</p>
           <h1>How close is <em>close enough?</em></h1>
-          <p>For this page I showed Claude two photos of the first white card, one shot apart, and asked it to find the new hole.</p>
+          <p>For this page I showed Claude two photos of the first white card, one shot apart, and asked it to find the new hole.{" "}
+            <a className="prompt-link" href="https://github.com/wrayx/target-score-llm/blob/main/prompts/box.txt">Read the prompt ↗</a></p>
           <figure className="model-reply">
             <figcaption className="eyebrow">Claude’s response <span>· Haiku 4.5</span></figcaption>
             <blockquote>“{model.reasoning}”</blockquote>

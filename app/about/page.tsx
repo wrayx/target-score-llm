@@ -54,6 +54,7 @@ export default function StoryPage() {
         <div>
           <p className="crumb">2025–26 · Claude + OpenCV</p>
           <h2>A smaller job <em>for Claude.</em></h2>
+          <p className="links"><a className="btn" href="https://github.com/wrayx/target-score-llm">Site and prompts ↗</a></p>
         </div>
         <div className="prose">
           <p>Each new card broke my settings. A vision model had none to tune, so I first
