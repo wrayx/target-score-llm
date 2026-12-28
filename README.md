@@ -30,9 +30,19 @@ To look at the finished build:
 python3 -m http.server 4417 --bind 127.0.0.1 --directory "$PWD/out"
 ```
 
-It is a static Next.js export, so any file host can serve `out/`. Cloudflare Pages and
-Netlify also read `public/_redirects`, which sends the addresses of the old web app to
-the pages that are left.
+## Hosting
+
+It is a static Next.js export, served as static assets on Cloudflare Workers. In the
+dashboard the build command is `npm run build` and the deploy command is
+`npx wrangler deploy`. `wrangler.jsonc` says what to serve. `public/_redirects` sends the
+addresses of the old web app to the pages that are left.
+
+To try it the way Cloudflare serves it, redirects included:
+
+```bash
+npm run build
+npx wrangler dev
+```
 
 ## Pages
 

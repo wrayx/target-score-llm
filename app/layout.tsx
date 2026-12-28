@@ -54,10 +54,10 @@ export const metadata: Metadata = {
       "Find the new hole in four pairs of photos. Then see how Claude and OpenCV tackled the same problem.",
     images: [
       {
-        url: "/og-image.png",
+        url: "/share.jpg",
         width: 1200,
         height: 630,
-        alt: "Auto-capture HUD scoring 10 shots on a bullseye target with live telemetry, scoreboard, and tracking overlay.",
+        alt: "Two photos of a paper target, one shot apart. The first has three holes, the second has four.",
       },
     ],
   },
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     title: "Which hole is new? · target/score",
     description:
       "Find the new hole in four pairs of photos. Then see how Claude and OpenCV tackled the same problem.",
-    images: ["/og-image.png"],
+    images: ["/share.jpg"],
   },
 };
 
