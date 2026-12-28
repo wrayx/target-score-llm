@@ -1,0 +1,5 @@
+TARGET TYPE: Template 01
+- This target has 10 rings. Ring 10 is the innermost (highest score), ring 1 is the outermost (lowest score).
+- Layout: Concentric circle target with thin lines on a plain, light background. No solid filled colour areas — all rings are outlined only. Ring 1 is the outermost (largest), ring 10 is the innermost (smallest). The target sits inside a black outer bounding box with a 'Target Shooting System' header printed above it.
+- Rings 1 through 9 are explicitly labelled along the horizontal and vertical axes. The center ring (10) is unmarked — it is the small circle inside the '9' label. Shot holes appear as dark perforations against the light background. Template replaced on 2026-04-23 with a fresh scan of the user's home-printed card; the previous template was extracted via rectangular-shape match from a group_1 baseline image and its line weight / border geometry didn't match fresh home-prints, causing SIFT alignment failures on session_09.
+- Shots outside all rings score 0.

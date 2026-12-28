@@ -11,9 +11,9 @@ The first two versions have their own repositories:
 - [target-score-py](https://github.com/wrayx/target-score-py), Python and OpenCV
 - [target-score-cpp](https://github.com/wrayx/target-score-cpp), the rewrite in C++
 
-Only the site is here. The photos, Claude's answer and the measurements were saved
-beforehand, so it needs no API key, database or upload service. The code that did the
-scoring is in a separate project.
+Here you find the site and the two prompts. The photos, Claude's answer and the
+measurements on the site were saved beforehand, so it needs no API key, database or
+upload service. The code that measures the hole is in a separate project.
 
 ## Run it
 
@@ -39,6 +39,31 @@ the pages that are left.
 - `/` is the game, then why I added Claude and what happened next.
 - `/demo/live/` follows one shot from Claude's box to the score.
 - `/about/` tells the three versions. wrayx.uk links to it, so keep the address.
+
+## The prompts
+
+First I asked Claude for a score. It often placed the hole too close to the centre, so a
+day later I asked for less: only a box around the new hole. OpenCV did the rest.
+
+- `prompts/score.txt` asks for the score. This is the wording of 15 April 2026. A shorter
+  first try from the day before isn't here.
+- `prompts/box.txt` asks for the box. It has not changed since 16 April 2026, and it gave the
+  answer on the site.
+- `prompts/white-card.txt` describes the card and goes into both. It still has a note
+  about a new scan that was meant for me, not for Claude. I left it in, because it was
+  there when Claude gave the answer on the site.
+
+You can put the same question to Claude:
+
+```bash
+pip install anthropic pillow
+python prompts/ask.py --show     # print the prompt, send nothing
+ant auth login                   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart
+python prompts/ask.py            # one paid API call
+```
+
+Don't expect the same box as on the site. Claude's answers vary, and the site's box came
+from the whole card, while the photos here are cropped to the rings.
 
 ## Where the photos and numbers come from
 
