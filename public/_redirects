@@ -1,0 +1,9 @@
+# Old addresses of the online scorer and of the batch demo. Cloudflare Pages and Netlify read this file.
+/session       /demo/live/   301
+/session/*     /demo/live/   301
+/live          /demo/live/   301
+/batch         /demo/live/   301
+/demo          /demo/live/   301
+/demo/batch    /demo/live/   301
+/demo/batch/*  /demo/live/   301
+/history       /             301

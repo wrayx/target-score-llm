@@ -1,0 +1,36 @@
+{
+  "model": {
+    "name": "claude-haiku-4-5-20251001",
+    "asked": "2026-12-28",
+    "box": {
+      "x_min": 0.58,
+      "y_min": 0.48,
+      "x_max": 0.68,
+      "y_max": 0.58
+    },
+    "reasoning": "Found new perforation in the AFTER image on the right side of the target, between rings 8 and 9, approximately at the 3 o'clock position relative to the center. This hole is clearly visible in the second image but absent in the first image."
+  },
+  "box": [
+    59.37,
+    47.66,
+    71.09,
+    59.37
+  ],
+  "search": [
+    53.52,
+    41.8,
+    76.95,
+    65.23
+  ],
+  "hole": [
+    56.47,
+    57.09
+  ],
+  "centre": [
+    50.0,
+    50.0
+  ],
+  "distance_px": 122.9,
+  "ring_width_px": 61.8,
+  "score": 9.0
+}

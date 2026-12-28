@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-04-18T17:39:42Z",
+  "source": {
+    "group": "group_1",
+    "template": "template_01",
+    "shot_index": 1
+  },
+  "template": {
+    "id": "template_01",
+    "width": 1500,
+    "height": 1500,
+    "paper_width_cm": 14.1,
+    "ring_groups": [
+      {
+        "center_x": 750,
+        "center_y": 750,
+        "ring_width_pixels": 61.8,
+        "outer_radius_pixels": 618
+      }
+    ],
+    "num_rings": 10
+  },
+  "scout": {
+    "roi": {
+      "x_min": 0.4,
+      "y_min": 0.65,
+      "x_max": 0.55,
+      "y_max": 0.8
+    },
+    "padded_roi": {
+      "x_min": 0.325,
+      "y_min": 0.575,
+      "x_max": 0.625,
+      "y_max": 0.875
+    },
+    "reasoning": "Found new dark perforation in the lower portion of the target, appearing to be located between rings 5 and 6.",
+    "confidence": "high",
+    "latency_ms": 4017,
+    "model": "claude-scout"
+  },
+  "measurement": {
+    "centroid_px": {
+      "x": 674.2,
+      "y": 1067.7
+    },
+    "distance_px": 326.6,
+    "ring": 5,
+    "score": 5.7,
+    "position_norm": {
+      "x": 0.4495,
+      "y": 0.7118
+    },
+    "blob": {
+      "bbox_px": {
+        "x": 646,
+        "y": 1048,
+        "w": 54,
+        "h": 44
+      },
+      "area_px": 1411.0
+    }
+  },
+  "alignment": {
+    "method": "SIFT + FLANN (Lowe 0.7, RANSAC)"
+  },
+  "images": {
+    "aligned_before": "/demo/aligned_before.jpg",
+    "aligned_after": "/demo/aligned_after.jpg",
+    "inliers": "/demo/inliers.jpg"
+  }
+}
