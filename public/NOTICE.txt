@@ -1,0 +1,11 @@
+target/score — Photos and videos
+
+Copyright (c) 2026 wrayx. All rights reserved.
+
+The MIT licence for the source code and prompts excludes the photographs
+and videos in this project, including crops, annotated photos, video stills
+and the share image.
+
+This notice covers the JPEG and MP4 files in about/ and demo/ (including
+their subdirectories) and share.jpg. Paths are relative to the website
+root, which is the public/ directory in the source repository.

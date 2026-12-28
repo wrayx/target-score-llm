@@ -93,4 +93,14 @@ from the whole card, while the photos here are cropped to the rings.
   examples use the formula of that time, `11 - distance / ring width`. I changed the
   formula on 26 April.
 
-The fonts are Instrument Serif, Inter and JetBrains Mono. Their licences are in `app/fonts/`.
+## Licence
+
+The [MIT licence](LICENSE) covers the website source code, the Python example,
+the prompts and the card description in [prompts/](prompts/).
+
+**Photos and videos © 2026 wrayx. All rights reserved.** The MIT licence excludes
+these files, including the annotated images, video stills and share image.
+See the [media copyright notice](public/NOTICE.txt).
+
+Instrument Serif, Inter and JetBrains Mono each use the SIL Open Font License 1.1.
+The [font licences](app/fonts/) are included alongside the fonts.
