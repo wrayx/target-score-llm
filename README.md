@@ -50,6 +50,14 @@ npx wrangler dev
 - `/demo/live/` follows one shot from Claude's box to the score.
 - `/about/` tells the three versions. wrayx.uk links to it, so keep the address.
 
+## Editing the story
+
+Keep the site about the photo experiment. The later move to continuous video
+and on-device scoring explains how the experiment ended. The camera captured
+the video and the phone processed it. Keep later product names and launch
+plans out of this archive. Preserve the real results, including the misses,
+and distinguish an automatic result from a correction made by hand.
+
 ## The prompts
 
 First I asked Claude for a score. It often placed the hole too close to the centre, so a
